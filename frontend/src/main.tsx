@@ -58,28 +58,28 @@ function App() {
   const filtered = assets.filter(a => a.group === group && a.name.toLowerCase().includes(query.trim().toLowerCase()))
   return <div className={paused ? 'gallery paused' : 'gallery'}>
     <a className="skip" href="#products">跳到产品图标</a>
-    <header className="header"><a className="wordmark" href="#">小角<span>XiaoJiao</span></a><nav aria-label="主导航"><a href="#products">产品</a><a href="#cases">案例</a><a href="#library">资产</a></nav><button className="motion-toggle" aria-pressed={paused} onClick={() => setPaused(!paused)}>{paused ? '播放动态' : '暂停动态'}<span aria-hidden="true">{paused ? ' ▷' : ' Ⅱ'}</span></button></header>
+    <header className="header"><a className="wordmark" href="#">小角<span>VI 生成器</span></a><nav aria-label="主导航"><a href={assetUrl('/generator.html')}>图标生成</a><a href="#cases">设计案例</a><a href={assetUrl('/materials.html')}>素材库</a></nav><button className="motion-toggle" aria-pressed={paused} onClick={() => setPaused(!paused)}>{paused ? '播放动态' : '暂停动态'}<span aria-hidden="true">{paused ? ' ▷' : ' Ⅱ'}</span></button></header>
     <main>
       <section className="hero" aria-labelledby="hero-title">
-        <div className="hero-title"><h1 id="hero-title">小角，大有不同。</h1><div><p>一个小角，四种产品性格。<br/>在这里，看见图标的更多可能。</p><a className="primary" href="#products">探索产品图标 <span>↘</span></a></div></div>
+        <div className="hero-title"><h1 id="hero-title">做一个，你的小角。</h1><div><p>选择表情、配色与动作，<br/>把你的小角变成可用的图标。</p><a className="primary" href={assetUrl('/generator.html')}>开始生成图标 <span>↗</span></a></div></div>
         <div className="hero-art" aria-label="四个产品图标">{products.map((p, i) => <button className={'hero-object object-' + i} key={p.id} onClick={() => choose(i)} aria-label={'查看 ' + p.name} style={{ '--delay': `${i * -.9}s` } as CSSProperties}><img src={assetUrl(root + p.stem + '-mark.png')} alt={p.name + ' 小角图标'} width="840" height="760" fetchPriority={i === 0 ? 'high' : 'auto'}/><span>{p.name}<span>{p.role}</span></span></button>)}</div>
         <div className="hero-bottom"><span>熟悉的双眼，标志性的切角。</span><span>原创角色与产品图标</span></div>
       </section>
       <section className="product-section" id="products" aria-labelledby="products-title">
-        <div className="section-head reveal"><h2 id="products-title">同一个小角。</h2><p>个性，生长在小角周围。</p></div>
+        <div className="section-head reveal"><h2 id="products-title">从小角，到品牌。</h2><p>四个产品，四种已经落地的表达。</p></div>
         <div className="product-stage" style={{ '--field': active.id === 'benchgo' ? bench.background : active.color, '--product-ink': active.ink } as CSSProperties}>
           <div className="product-tabs" aria-label="选择产品">{products.map((p, i) => <button key={p.id} aria-pressed={product === i} onClick={() => setProduct(i)}>{p.name}<span>{p.role}</span></button>)}</div>
           <div className="product-art" key={image}><img src={assetUrl(image + '.png')} alt={active.name + ' ' + modes.find(m => m[0] === mode)?.[1]} width="840" height="760"/><span className="product-signature">{active.name}</span></div>
           <div className="product-info"><div><h3>{active.line}</h3><p>{active.description}</p></div><div className="product-controls"><Modes value={mode} onChange={setMode}/>{active.id === 'benchgo' && <label className="palette-label">配色<select value={palette} onChange={e => setPalette(e.target.value)} disabled={mode === 'mono'}>{palettes.map(p => <option key={p.id} value={p.id}>{p.name}</option>)}</select></label>}<Downloads svg={image + '.svg'} png={image + '.png'}/></div></div>
         </div>
       </section>
-      <section className="cases-section" id="cases" aria-labelledby="cases-title"><div className="section-head reveal"><h2 id="cases-title">不止一种相遇。</h2><p>环绕、叠层、连接、陪伴。<br/>十二种形态，仍然是小角。</p></div>
+      <section className="cases-section" id="cases" aria-labelledby="cases-title"><div className="section-head reveal"><h2 id="cases-title">找一点设计灵感。</h2><p>十二种形态，更多创作方向。<br/>点击查看细节与完整文件。</p></div>
         <div className="case-wall">{studies.map((s, i) => <button className={'case reveal case-' + i % 4} key={s.id} onClick={() => { setDetailMode('mark'); setBase(false); setExhibit({ name: s.name, description: s.description, color: s.background, root: '/logos/studies/' + s.id, base: '/logos/studies/' + s.id + '-base', bundle: '/logos/studies/' + s.id + '.zip' }) }}><span className="case-image" style={{ background: s.background }}><img loading="lazy" src={assetUrl('/logos/studies/' + s.id + '-mark.png')} alt={s.name} width="840" height="760"/><span className="case-open" aria-hidden="true">↗</span></span><span className="case-caption"><strong>{s.name}</strong><span>{s.usage}</span></span></button>)}</div>
       </section>
-      <section className="library-section" id="library" aria-labelledby="library-title"><div className="section-head"><h2 id="library-title">小角的全部。</h2><p>从第一块基板，到每一种表情。<br/>每一份灵感，都在这里。</p></div>
+      <section className="library-section" id="library" aria-labelledby="library-title"><div className="section-head"><h2 id="library-title">创作，从素材开始。</h2><p>表情、穿戴与动作，沿用统一的视觉规则。<br/>从这里挑选你的小角性格。</p></div>
         <div className="library-tools"><div className="library-tabs" aria-label="资产分类">{['基准','表情','装饰','配色','历史','展板'].map(g => <button key={g} aria-pressed={group === g} onClick={() => { setGroup(g); setQuery('') }}>{g}</button>)}</div><input type="search" aria-label="搜索资产" placeholder="搜索资产" value={query} onChange={e => setQuery(e.target.value)}/></div>
-        {assetError ? <p role="alert">资产索引加载失败。<button onClick={() => setRetry(r => r + 1)}>重新加载</button></p> : !assets.length ? <p role="status">正在加载资产…</p> : <><div className="asset-grid">{filtered.map(a => <button key={a.id} onClick={() => setAsset(a)}><span><img loading="lazy" src={assetUrl(a.preview || a.png || a.svg)} alt={a.name} width="390" height="280"/></span><strong>{a.name}</strong></button>)}</div>{!filtered.length && <p role="status">没有找到这个名称，试试其他关键词。</p>}</>}
-        <div className="library-bottom"><span>源文件、历史方案与完整素材，全部保留。</span><a href={assetUrl('/assets/xiaojiao-assets.zip')} download>下载完整资产包 ↓</a></div>
+        {assetError ? <p role="alert">资产索引加载失败。<button onClick={() => setRetry(r => r + 1)}>重新加载</button></p> : !assets.length ? <p role="status">正在加载资产…</p> : <><div className="asset-grid">{filtered.slice(0, 8).map(a => <button key={a.id} onClick={() => setAsset(a)}><span><img loading="lazy" src={assetUrl(a.preview || a.png || a.svg)} alt={a.name} width="390" height="280"/></span><strong>{a.name}</strong></button>)}</div>{!filtered.length && <p role="status">没有找到这个名称，试试其他关键词。</p>}</>}
+        <div className="library-bottom"><a href={assetUrl('/materials.html')}>浏览完整素材库 ↗</a><a href={assetUrl('/assets/xiaojiao-assets.zip')} download>下载完整资产包 ↓</a></div>
       </section>
     </main>
     <footer><div><p>有小角的地方，<br/>就有一点不同。</p><a href="#">回到顶部 ↑</a></div><span className="footer-name" aria-hidden="true">XiaoJiao.</span><div className="footer-note"><span>小角原创角色</span><a href={assetUrl('/logos/vi/go-family-vi-assets.zip')} download>四产品完整 VI 资产包 ↓</a><a href={assetUrl('/logos/go/v2/go-family-v2.zip')} download>四个产品图标包 ↓</a></div></footer>

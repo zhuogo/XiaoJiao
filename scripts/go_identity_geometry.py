@@ -98,14 +98,17 @@ def drawing(name, mono=False, reverse=False, micro=False, app=False, palette=Non
           <path d="M49 82H551" fill="none" stroke="{b['muted']}" stroke-width="5"/>
         </g>'''
         art = face(b['color'], b['paper'], b['accent']) + toolbar
-    return f'<g data-part="placement" transform="translate(120 190)">{art}</g>'
+    # App/favicons use the character itself, centered at 90% of the square's
+    # width. Scale the complete drawing uniformly to preserve its geometry.
+    placement = 'translate(42 180.6) scale(1.26)' if app else 'translate(120 190)'
+    return f'<g data-part="placement" transform="{placement}">{art}</g>'
 
 
 def svg_for(name, variant, size=None, palette=None):
     app = variant in ('app', 'favicon')
     b = {**BRANDS[name], **(palette or {})}
     art = drawing(name, mono=variant in ('mono', 'reverse'), reverse=variant == 'reverse', micro=variant == 'favicon', app=app, palette=palette)
-    if app:
+    if app and name != 'benchgo':
         bg = b['paper'] if name == 'routergo' else b.get('app_background', b['dark'])
         art = f'<rect width="840" height="840" rx="184" fill="{bg}"/><g transform="translate(0 40)">{art}</g>'
     height = 840 if app else 760

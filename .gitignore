@@ -10,6 +10,7 @@ __pycache__/
 .venv/
 frontend/node_modules/
 frontend/dist/
+frontend/dist-review/
 .pytest_cache/
 backend/data/*.sqlite3*
 .env

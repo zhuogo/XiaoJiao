@@ -38,8 +38,55 @@ class ApiTests(unittest.TestCase):
     def test_random(self):
         for _ in range(100):
             r=self.c.post('/api/random'); self.assertEqual(r.status_code,200); self.assertEqual(self.c.post('/api/validate',json=r.json()).json()['warnings'],[])
+            self.assertLessEqual(len(r.json()['decorations']), 2)
+
+    def test_intentional_occlusion_and_conflicts(self):
+        state=copy.deepcopy(self.state)
+        state['decorations']=['scene-book','deco-scarf']
+        warnings=self.c.post('/api/validate',json=state).json()['warnings']
+        self.assertTrue(any('重叠' in w for w in warnings))
+        self.assertFalse(any('切角' in w for w in warnings))
+    def test_avatar_seeded_svg(self):
+        url='/api/avatar/svg?seed=xiaojiao&size=256'
+        r=self.c.get(url)
+        self.assertEqual(r.status_code,200)
+        self.assertTrue(r.headers['content-type'].startswith('image/svg+xml'))
+        root=ET.fromstring(r.content)
+        self.assertEqual((root.get('width'),root.get('height')),('256','184'))
+        self.assertEqual(r.content,self.c.get(url).content)
+        self.assertNotEqual(r.content,self.c.get('/api/avatar/svg?seed=another').content)
+        self.assertEqual(r.headers['cache-control'],'public, max-age=86400')
+        self.assertEqual(r.headers['access-control-allow-origin'],'*')
+
+    def test_avatar_random_and_png(self):
+        from unittest.mock import patch
+        with patch('backend.app.secrets.token_hex', side_effect=['one', 'two']):
+            a=self.c.get('/api/avatar/svg')
+            b=self.c.get('/api/avatar/svg')
+        self.assertEqual(a.headers['cache-control'],'no-store')
+        self.assertNotEqual(a.content,b.content)
+        r=self.c.get('/api/avatar/png?seed=??&size=128')
+        self.assertEqual(r.status_code,200)
+        self.assertEqual(r.headers['content-type'],'image/png')
+        self.assertEqual(r.content[:8],b'\x89PNG\r\n\x1a\n')
+        self.assertEqual(struct.unpack('>II',r.content[16:24]),(128,92))
+
+    def test_avatar_invalid(self):
+        for url in ['/api/avatar/jpeg', '/api/avatar/svg?size=0',
+                    '/api/avatar/png?size=1025', '/api/avatar/svg?seed='+'a'*257]:
+            self.assertEqual(self.c.get(url).status_code,422)
+        self.assertEqual(self.c.get('/api/avatar/svg?seed=').status_code,200)
+
     def test_attachment_conflict(self):
         state=copy.deepcopy(self.state);state['decorations']=['deco-hat-beanie','deco-hat-cap']
         self.assertEqual(self.c.post('/api/compose',json=state).status_code,422)
+
+    def test_each_decoration_is_usable(self):
+        for decoration in CATALOG['decorations']:
+            state = copy.deepcopy(self.state)
+            state['decorations'] = [decoration['id']]
+            result = self.c.post('/api/validate', json=state)
+            self.assertEqual(result.status_code, 200)
+            self.assertEqual(result.json()['warnings'], [], decoration['id'])
 
 if __name__=='__main__': unittest.main()

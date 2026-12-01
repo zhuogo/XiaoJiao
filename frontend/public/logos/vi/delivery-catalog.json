@@ -34,8 +34,8 @@
     "name": "BenchGo",
     "version": "1.0",
     "files": 85,
-    "bytes": 1886392,
-    "sha256": "d55c926b6a5c92d56c38ad38d2f2a63287af61a07babe03080e7831d88a19079",
+    "bytes": 1870743,
+    "sha256": "db7134ef8c631346449d05781786e443cc91ff8a1ca2b6d88ffeff56ee297764",
     "bundle": "/logos/vi/benchgo-vi-assets.zip",
     "guide": "/logos/vi/benchgo-vi-guidelines.pdf"
   }

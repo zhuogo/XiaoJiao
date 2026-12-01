@@ -334,18 +334,18 @@
         },
         "app.svg": {
           "path": "vi/benchgo/app.svg",
-          "bytes": 1307,
-          "sha256": "0c820b8ff60ecbd2300f50cd3153cc4de811f3b2c4c3fe5508d94bc385e39702"
+          "bytes": 1228,
+          "sha256": "9b75a67910d6c83e76b63de5d5d01a8c4e1a4078522e42394c8ce1e9008d4a14"
         },
         "icon-192.png": {
           "path": "vi/benchgo/icon-192.png",
-          "bytes": 4469,
-          "sha256": "3abf64e1257143f2ffd5a4cdcbc23219ad69436d73eeaeed64f7db60e6554ec5"
+          "bytes": 4460,
+          "sha256": "45829e1048b5d4a93713b41e6d3d794e28b44d9012bc4b663a113a3cb86cf83e"
         },
         "icon-512.png": {
           "path": "vi/benchgo/icon-512.png",
-          "bytes": 13007,
-          "sha256": "fc00b52c9366dca499455c0caec22d8c3b407d166dc844080186f80ee34b9b46"
+          "bytes": 11841,
+          "sha256": "11c97744bd9558ae294dce4f6ea5da7c5514bfe980d8127933c92fd82ba4b7bb"
         },
         "maskable-512.png": {
           "path": "vi/benchgo/maskable-512.png",
@@ -354,18 +354,18 @@
         },
         "apple-touch-icon.png": {
           "path": "vi/benchgo/apple-touch-icon.png",
-          "bytes": 4156,
-          "sha256": "468ff1a42424dde30d7ecddceb4e7a85981aba81fcde774cb2f6d4b485b11921"
+          "bytes": 4088,
+          "sha256": "d86614bae69043300ea9d7685b950eca33284f5c075996ce26f7ab32c32288c2"
         },
         "favicon.svg": {
           "path": "vi/benchgo/favicon.svg",
-          "bytes": 659,
-          "sha256": "6268396f51d555bb96ec39e467b74158e9b55dcfc385c1d7066839ac14a5c397"
+          "bytes": 581,
+          "sha256": "a9a59beff32858740edc008942e44537a8e2062c85351c5c10650bb09eaf9686"
         },
         "favicon.ico": {
           "path": "vi/benchgo/favicon.ico",
-          "bytes": 5621,
-          "sha256": "548db14cea8d3284df287c51fef18ee799329391a1a9796f50f91239e0f690e1"
+          "bytes": 5396,
+          "sha256": "3ca62d22d2d04c9b871f7436b3053d6019fce92517386021f9be41f5ebfb5c23"
         },
         "tokens.json": {
           "path": "vi/benchgo/tokens.json",
@@ -379,20 +379,20 @@
         },
         "package": {
           "path": "logos/vi/benchgo-vi-assets.zip",
-          "bytes": 1886392,
-          "sha256": "d55c926b6a5c92d56c38ad38d2f2a63287af61a07babe03080e7831d88a19079"
+          "bytes": 1870743,
+          "sha256": "db7134ef8c631346449d05781786e443cc91ff8a1ca2b6d88ffeff56ee297764"
         },
         "guidelines": {
           "path": "logos/vi/benchgo-vi-guidelines.pdf",
-          "bytes": 606346,
-          "sha256": "9e05a3985089a24a8a56aecccd9d8f344228d0f62a815b8d62658d2016c9ab20"
+          "bytes": 606678,
+          "sha256": "7869c5364591d6dff3bdf07d2e48d3c4182acbfab04f82c45da89a0445d3346d"
         }
       }
     }
   },
   "familyPackage": {
     "path": "logos/vi/go-family-vi-assets.zip",
-    "bytes": 8345872,
-    "sha256": "d947d102963d1b94b992118b8a9406d953fd29c6e7256e0052c556d5945557cf"
+    "bytes": 8330113,
+    "sha256": "62d69a79e1df921594dd4d94336b0c746439c34586a7594497faf2d6fe57b729"
   }
 }

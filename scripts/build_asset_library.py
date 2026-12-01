@@ -46,11 +46,11 @@ for folder in ['00-基板', '01-主标识', '02-应用图标', '03-社交头像'
 extra_names = {13:'闪闪', 14:'斜眼', 15:'无语', 16:'害羞', 18:'惊恐', 19:'可怜', 20:'盯', 21:'思考', 22:'窃喜'}
 for expr in CATALOG['expressions']:
     render(extra_names.get(expr['no'], expr['name']), '表情', expr['id'], expression=expr['id'])
-deco_names = ['毛线帽','棒球帽','贝雷帽','蝴蝶结','发夹','圣诞帽','圆框眼镜','墨镜','围巾','爱心','睡眠 ZZZ','书本','账本','完成','查找','提醒','进度']
+deco_names = ['毛线帽','棒球帽','贝雷帽','蝴蝶结','发夹','圣诞帽','圆框眼镜','墨镜','围巾','爱心','睡眠 ZZZ','看书','账本','完成','查找','提醒','进度']
 for deco, name in zip(CATALOG['decorations'], deco_names, strict=True):
     render(name, '装饰', deco['id'], decorations=[deco['id']])
-for palette, name in zip(CATALOG['palettes'], ['原味','墨玉','蜜桃','抹茶','海盐','樱花','落日','夜航'], strict=True):
-    render(name, '配色', 'palette-' + palette['id'], palette=palette)
+for palette in CATALOG['palettes']:
+    render(palette['name'], '配色', 'palette-' + palette['id'], palette=palette)
 for item in json.loads((PUBLIC / 'logos/collection.json').read_text(encoding='utf-8')):
     add(item['name'], '配色', PUBLIC / 'logos' / (item['id'] + '-mark.svg'), PUBLIC / 'logos' / (item['id'] + '-mark.png'))
 for item in json.loads((ROOT / 'frontend/src/data/benchgo-palettes.json').read_text(encoding='utf-8')):
@@ -89,7 +89,7 @@ with zipfile.ZipFile(DEST / 'xiaojiao-assets.zip', 'w', zipfile.ZIP_DEFLATED) as
     for package in sorted((PUBLIC / 'logos/vi').glob('*-vi-assets.zip')):
         if not package.name.startswith('go-family-'):
             archive.write(package, package.relative_to(PUBLIC))
-    archive.write(ROOT / 'backend/data/catalog.json', 'modules/source-catalog.json')
+    archive.writestr('modules/source-catalog.json', json.dumps(CATALOG, ensure_ascii=False))
     for path in sorted(DEST.glob('*')):
         if path.suffix in {'.svg', '.png', '.json'}:
             archive.write(path, 'modules/' + path.name)

@@ -38,7 +38,11 @@ def compose(expressions, geometry, decorations, palette, expression_id, deco_ids
     ex = next((e for e in expressions if e["id"] == expression_id), None)
     if ex is None:
         raise ValueError(f"找不到表情 {expression_id}")
-    parts.append(tokify(ex["fragment"]))
+    expression_fragment = ex["fragment"]
+    for decoration in decorations:
+        if decoration['id'] in deco_ids:
+            expression_fragment = decoration.get('expression_overrides', {}).get(expression_id, expression_fragment)
+    parts.append(tokify(expression_fragment))
     for did in deco_ids:
         d = next((x for x in decorations if x["id"] == did), None)
         if d is None:
