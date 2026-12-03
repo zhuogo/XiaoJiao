@@ -1,6 +1,6 @@
 # 品牌资产使用说明
 
-本仓库包含小角、DraftGo、RouterGo、SelfGo、BenchGo 的品牌图标与 VI 资产。
+本仓库包含小角、DraftGo、RouterGo、SelfGo、BenchGo 和 Reply Desk 的品牌图标与 VI 资产。
 
 - 可下载或公开访问，不等于获得开放源代码许可、商标许可或自由再分发许可。
 - 项目内获授权的使用者可按 VI 规范接入；外部使用、修改、再分发与商业用途应先取得资产所有者授权。

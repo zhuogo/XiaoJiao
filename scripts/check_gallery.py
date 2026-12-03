@@ -19,7 +19,7 @@ def deployed(path):
 
 def check_files():
     items = json.loads((PUBLIC / 'assets/catalog.json').read_text(encoding='utf-8'))
-    assert len(items) == 102
+    assert len(items) == 103
     assert len([item for item in items if item['id'].startswith('vi-')]) == 4
     for item in items:
         for key in ['svg', 'png', 'preview', 'pdf', 'bundle', 'guide', 'boardBundle']:
@@ -44,9 +44,14 @@ def check_browser():
         errors = []
         page.on('pageerror', lambda error: errors.append(str(error)))
         page.goto(BASE_URL, wait_until='networkidle')
-        expect(page).to_have_title('小角 · 图标展厅')
+        expect(page).to_have_title('小角 VI 生成器 · 设计你的小角')
         assert page.get_by_text('我的项目', exact=True).count() == 0
-        expect(page.locator('.hero-object')).to_have_count(4)
+        expect(page.locator('.hero-object')).to_have_count(5)
+        page.get_by_role('button', name='查看 Reply Desk', exact=True).click()
+        expect(page.locator('.product-art img')).to_have_attribute('src', deployed('/vi/reply-desk/icon-512.png'))
+        with page.expect_download() as icon_download:
+            page.get_by_role('link', name='下载桌面图标包').click()
+        assert icon_download.value.suggested_filename == 'reply-desk-icons.zip'
         page.get_by_role('button', name='查看 BenchGo', exact=True).click()
         page.locator('.palette-label select').select_option('sky')
         expect(page.locator('.product-art img')).to_have_attribute('src', deployed('/logos/go/v2/benchgo-sky-mark.png'))
@@ -71,7 +76,7 @@ def check_browser():
         expect(page.locator('dialog')).not_to_be_visible()
         expect(page.locator('.case').first).to_be_focused()
         page.locator('.library-tabs').get_by_role('button', name='表情', exact=True).click()
-        expect(page.locator('.asset-grid button')).to_have_count(21)
+        expect(page.locator('.asset-grid button')).to_have_count(8)
         page.get_by_role('searchbox').fill('思考')
         expect(page.locator('.asset-grid button')).to_have_count(1)
         page.locator('.asset-grid button').click()
@@ -82,6 +87,7 @@ def check_browser():
         for group in ['基准', '装饰', '配色', '历史', '展板']:
             page.locator('.library-tabs').get_by_role('button', name=group, exact=True).click()
             assert page.locator('.asset-grid button').count() > 0
+        page.get_by_role('searchbox').fill('DraftGo')
         page.locator('.asset-grid').get_by_role('button', name='DraftGo · VI 资产包').click()
         expect(page.locator('#detail-title')).to_have_text('DraftGo · VI 资产包')
         with page.expect_download() as vi_download:
@@ -93,6 +99,10 @@ def check_browser():
         expect(page.locator('dialog').get_by_role('link', name='下载品牌规范手册')).to_have_attribute('href', deployed('/logos/vi/draftgo-vi-guidelines.pdf'))
         expect(page.locator('dialog').get_by_role('link', name='仅下载展板文件包')).to_have_attribute('href', deployed('/logos/vi/draftgo-vi.zip'))
         expect(page.get_by_role('link', name='四产品完整 VI 资产包')).to_have_attribute('href', deployed('/logos/vi/go-family-vi-assets.zip'))
+        page.keyboard.press('Escape')
+        page.locator('.library-tabs').get_by_role('button', name='产品图标', exact=True).click()
+        page.locator('.asset-grid').get_by_role('button', name='Reply Desk · 应用图标').click()
+        expect(page.locator('dialog').get_by_role('link', name='下载桌面图标包')).to_have_attribute('href', deployed('/vi/reply-desk/reply-desk-icons.zip'))
         page.keyboard.press('Escape')
         page.get_by_role('button', name='暂停动态').click()
         expect(page.locator('.gallery')).to_have_class('gallery paused')
@@ -107,6 +117,10 @@ def check_browser():
             if url:
                 assert url.startswith(PREFIX + '/'), url
                 assert (PUBLIC / unquote(url[len(PREFIX):]).lstrip('/')).is_file(), url
+        assert not errors, errors
+        page.goto(urljoin(BASE_URL, 'materials.html#product-icons'))
+        page.get_by_role('button', name='放大 Reply Desk · 应用图标').click()
+        expect(page.locator('dialog').get_by_role('link', name='下载桌面图标包')).to_have_attribute('href', deployed('/vi/reply-desk/reply-desk-icons.zip'))
         assert not errors, errors
         browser.close()
     print('Production interactions, downloads, reduced motion and responsive boundaries passed.')

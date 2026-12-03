@@ -3,12 +3,12 @@ import { createRoot } from 'react-dom/client'
 import { assetUrl } from './asset-url'
 import './materials.css'
 
-type Asset = { id: string; name: string; group: string; svg: string; png?: string; preview?: string }
+type Asset = { id: string; name: string; group: string; svg: string; png?: string; preview?: string; bundle?: string }
 type Review = Record<string, { flagged: boolean; note: string }>
-const groups = ['全部', '表情', '装饰', '配色', '基准', '历史', '展板']
+const groups = ['全部', '表情', '装饰', '配色', '基准', '历史', '展板', '产品图标']
 function App() {
   const [assets, setAssets] = useState<Asset[]>([]), [error, setError] = useState(false), [reload, setReload] = useState(0)
-  const [group, setGroup] = useState('表情'), [query, setQuery] = useState(''), [onlyFlagged, setOnlyFlagged] = useState(false)
+  const [group, setGroup] = useState(() => location.hash === '#product-icons' ? '产品图标' : '表情'), [query, setQuery] = useState(''), [onlyFlagged, setOnlyFlagged] = useState(false)
   const [background, setBackground] = useState('gray'), [selected, setSelected] = useState<string[]>([]), [detail, setDetail] = useState<Asset | null>(null)
   const [review, setReview] = useState<Review>(() => { try { const v = JSON.parse(localStorage.getItem('xiaojiao-review-v1') || '{}'); return v && typeof v === 'object' && !Array.isArray(v) ? v : {} } catch { return {} } })
   const [storageError, setStorageError] = useState(false)
@@ -33,7 +33,7 @@ function App() {
         <div className="material-info"><div className="caption"><h3>{a.name}</h3><span>{a.group}</span></div><p className="filename" title={a.svg}>{a.svg.split('/').pop()}</p><div className="card-actions"><button aria-pressed={!!review[a.id]?.flagged} onClick={() => update(a.id, { flagged: !review[a.id]?.flagged })}>{review[a.id]?.flagged ? '已标记待调整' : '标记待调整'}</button><button disabled={!selected.includes(a.id) && selected.length >= 3} aria-pressed={selected.includes(a.id)} onClick={() => setSelected(s => s.includes(a.id) ? s.filter(id => id !== a.id) : [...s,a.id])}>{selected.includes(a.id) ? '取消对比' : '加入对比'}</button></div></div>
       </article>)}</div>}</section><p className="footnote">标记与备注保存在当前浏览器。素材保留原貌；内置背景不会随预览底色改变。</p>
     </main>
-    <dialog ref={dialog} onCancel={() => setDetail(null)} onClick={e => { if (e.target === e.currentTarget) setDetail(null) }} aria-labelledby="detail-name">{detail && <><div className="dialog-head"><h2 id="detail-name">{detail.name}</h2><button onClick={() => setDetail(null)} autoFocus>关闭 ×</button></div><div className={'detail-art '+background}>{picture(detail)}</div><p className="filename">{detail.svg}</p><label className="note-label">调整备注<textarea placeholder="例如：眼睛比例太大、装饰遮挡、配色不协调…" value={review[detail.id]?.note || ''} onChange={e => update(detail.id, {note:e.target.value})}/></label><div className="dialog-actions"><button aria-pressed={!!review[detail.id]?.flagged} onClick={() => update(detail.id, {flagged:!review[detail.id]?.flagged})}>{review[detail.id]?.flagged ? '已标记待调整' : '标记待调整'}</button><a href={assetUrl(detail.svg)} target="_blank" rel="noreferrer">打开原图 ↗</a><a href={assetUrl(detail.svg)} download>下载源文件 ↓</a></div></>}</dialog>
+    <dialog ref={dialog} onCancel={() => setDetail(null)} onClick={e => { if (e.target === e.currentTarget) setDetail(null) }} aria-labelledby="detail-name">{detail && <><div className="dialog-head"><h2 id="detail-name">{detail.name}</h2><button onClick={() => setDetail(null)} autoFocus>关闭 ×</button></div><div className={'detail-art '+background}>{picture(detail)}</div><p className="filename">{detail.svg}</p><label className="note-label">调整备注<textarea placeholder="例如：眼睛比例太大、装饰遮挡、配色不协调…" value={review[detail.id]?.note || ''} onChange={e => update(detail.id, {note:e.target.value})}/></label><div className="dialog-actions"><button aria-pressed={!!review[detail.id]?.flagged} onClick={() => update(detail.id, {flagged:!review[detail.id]?.flagged})}>{review[detail.id]?.flagged ? '已标记待调整' : '标记待调整'}</button><a href={assetUrl(detail.svg)} target="_blank" rel="noreferrer">打开原图 ↗</a><a href={assetUrl(detail.svg)} download>下载源文件 ↓</a>{detail.group === '产品图标' && detail.bundle && <a href={assetUrl(detail.bundle)} download>下载桌面图标包 ↓</a>}</div></>}</dialog>
   </div>
 }
 createRoot(document.getElementById('root')!).render(<App/> )

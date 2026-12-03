@@ -78,6 +78,9 @@ if vi_catalog.exists():
             item.update(name=delivery['name'] + ' · VI 资产包', bundle=delivery['bundle'],
                         guide=delivery['guide'], boardBundle=stem + '.zip', fileCount=delivery['files'])
         items.append(item)
+items.append(dict(id='reply-desk-icon', name='Reply Desk · 应用图标', group='产品图标',
+                  svg='/vi/reply-desk/reply-desk.png', preview='/vi/reply-desk/icon-512.png',
+                  bundle='/vi/reply-desk/reply-desk-icons.zip'))
 (DEST / 'catalog.json').write_text(json.dumps(items, ensure_ascii=False), encoding='utf-8')
 # Include source artwork and the four complete delivery packages, but no redundant
 # family ZIPs, other nested archives or private project data.
@@ -89,6 +92,9 @@ with zipfile.ZipFile(DEST / 'xiaojiao-assets.zip', 'w', zipfile.ZIP_DEFLATED) as
     for package in sorted((PUBLIC / 'logos/vi').glob('*-vi-assets.zip')):
         if not package.name.startswith('go-family-'):
             archive.write(package, package.relative_to(PUBLIC))
+    for path in sorted((PUBLIC / 'vi/reply-desk').iterdir()):
+        if path.suffix in {'.png', '.ico', '.icns'}:
+            archive.write(path, path.relative_to(PUBLIC))
     archive.writestr('modules/source-catalog.json', json.dumps(CATALOG, ensure_ascii=False))
     for path in sorted(DEST.glob('*')):
         if path.suffix in {'.svg', '.png', '.json'}:

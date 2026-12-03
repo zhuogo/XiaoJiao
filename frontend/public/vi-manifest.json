@@ -388,6 +388,43 @@
           "sha256": "7869c5364591d6dff3bdf07d2e48d3c4182acbfab04f82c45da89a0445d3346d"
         }
       }
+    },
+    "reply-desk": {
+      "name": "Reply Desk",
+      "role": "会话采集",
+      "kind": "icons",
+      "files": {
+        "reply-desk.png": {
+          "path": "vi/reply-desk/reply-desk.png",
+          "bytes": 644836,
+          "sha256": "63308fb758f77bb27fc82f19d5e9ec94a7533afed240a53304b2ce5585e0e00a"
+        },
+        "icon-192.png": {
+          "path": "vi/reply-desk/icon-192.png",
+          "bytes": 29018,
+          "sha256": "9f8ad2e723f7f78a3245dfc26854317933ed06e4725b082d22bb7e97042bccb0"
+        },
+        "icon-512.png": {
+          "path": "vi/reply-desk/icon-512.png",
+          "bytes": 201161,
+          "sha256": "de65e87046479c60cb77a555450bfc9c1a1e7308b80f1cd0bb80636934955bc3"
+        },
+        "reply-desk.ico": {
+          "path": "vi/reply-desk/reply-desk.ico",
+          "bytes": 82425,
+          "sha256": "dd2a349e3a875ac1451e37bfcf7bd461c0bcc066ae64f71762f4de455c8e80e8"
+        },
+        "reply-desk.icns": {
+          "path": "vi/reply-desk/reply-desk.icns",
+          "bytes": 1171377,
+          "sha256": "4f9874a777984c30fce246455c53ad1dccb2b7e58e054adfb41c433f8b62b308"
+        },
+        "package": {
+          "path": "vi/reply-desk/reply-desk-icons.zip",
+          "bytes": 1895685,
+          "sha256": "69942e89c3f7c7e16843f1b51eff632de699f3e37eace84db2c59d1c5b39ae84"
+        }
+      }
     }
   },
   "familyPackage": {

@@ -28,7 +28,7 @@ def record_check(record, base):
 def check():
     manifest = json.loads((PUBLIC / 'vi-manifest.json').read_text(encoding='utf-8'))
     assert manifest['schemaVersion'] == 1
-    assert set(manifest['products']) == {'draftgo','routergo','selfgo','benchgo'}
+    assert set(manifest['products']) == {'draftgo','routergo','selfgo','benchgo','reply-desk'}
     count = 0
     for product in manifest['products'].values():
         for record in product['files'].values():
@@ -50,6 +50,12 @@ def check():
             assert archive.testzip() is None
             assert not any('..' in Path(name).parts or name.startswith('/') for name in names)
             assert not any(name.endswith(('.sqlite3','.env','.ttf','.ttc','.woff','.woff2')) for name in names)
+            if product.get('kind') == 'icons':
+                expected = {'reply-desk.png', 'reply-desk.ico', 'reply-desk.icns'}
+                assert set(names) == expected
+                for name in expected:
+                    assert sha(archive.read(name)) == product['files'][name]['sha256']
+                continue
             prefix = product['name'] + '-VI/'
             index = json.loads(archive.read(prefix + '00-使用说明/manifest.json'))
             for entry in index['files']:
@@ -64,7 +70,7 @@ def check():
                 assert (PUBLIC / item[key].lstrip('/')).is_file(), item[key]
     forbidden = [p for p in PUBLIC.rglob('*') if p.is_file() and (p.name.startswith('.env') or '.sqlite' in p.name or p.suffix in {'.log','.pyc'})]
     assert not forbidden, forbidden
-    print(f'Static distribution passed: {len(assets)} library entries, {count} verified file references, four complete VI packages.')
+    print(f'Static distribution passed: {len(assets)} library entries, {count} verified file references.')
 
 
 class Assets(HTMLParser):

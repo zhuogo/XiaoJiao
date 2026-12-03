@@ -1,6 +1,6 @@
 # 小角 · 卓越构建
 
-DraftGo、RouterGo、SelfGo、BenchGo 的图标展厅与完整数字产品 VI 资产库。
+DraftGo、RouterGo、SelfGo、BenchGo 和 Reply Desk 的图标展厅与数字产品 VI 资产库。
 
 - 展厅：https://zhuogo.github.io/XiaoJiao/
 - 静态资产索引：https://zhuogo.github.io/XiaoJiao/vi-manifest.json
@@ -29,8 +29,11 @@ vi/selfgo/icon-512.png
 vi/benchgo/favicon.svg
 vi/benchgo/tokens.json
 vi/benchgo/variables.css
+vi/reply-desk/reply-desk-icons.zip
 logos/vi/go-family-vi-assets.zip
 ```
+
+Reply Desk 图标包包含透明底 PNG、Windows ICO 和 macOS ICNS，可直接从产品展台或素材库下载。
 
 示例（把 `ASSET_SITE` 替换为实际部署地址，末尾保留 `/`）：
 
