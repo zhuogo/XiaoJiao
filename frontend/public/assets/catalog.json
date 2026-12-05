@@ -1,1 +1,1048 @@
-[{"id": "94", "name": "产品家族", "group": "产品", "svg": "/logos/go/v2/go-family-board.png", "png": null, "bundle": "/logos/vi/go-family-vi-assets.zip"}, {"id": "vi-draftgo", "name": "DraftGo · VI 资产包", "group": "产品", "svg": "/logos/vi/draftgo-vi.svg", "png": "/logos/vi/draftgo-vi.png", "preview": "/logos/vi/draftgo-vi-preview.jpg", "pdf": "/logos/vi/draftgo-vi.pdf", "bundle": "/logos/vi/draftgo-vi-assets.zip", "guide": "/logos/vi/draftgo-vi-guidelines.pdf", "boardBundle": "/logos/vi/draftgo-vi.zip", "fileCount": 85}, {"id": "vi-routergo", "name": "RouterGo · VI 资产包", "group": "产品", "svg": "/logos/vi/routergo-vi.svg", "png": "/logos/vi/routergo-vi.png", "preview": "/logos/vi/routergo-vi-preview.jpg", "pdf": "/logos/vi/routergo-vi.pdf", "bundle": "/logos/vi/routergo-vi-assets.zip", "guide": "/logos/vi/routergo-vi-guidelines.pdf", "boardBundle": "/logos/vi/routergo-vi.zip", "fileCount": 85}, {"id": "vi-selfgo", "name": "SelfGo · VI 资产包", "group": "产品", "svg": "/logos/vi/selfgo-vi.svg", "png": "/logos/vi/selfgo-vi.png", "preview": "/logos/vi/selfgo-vi-preview.jpg", "pdf": "/logos/vi/selfgo-vi.pdf", "bundle": "/logos/vi/selfgo-vi-assets.zip", "guide": "/logos/vi/selfgo-vi-guidelines.pdf", "boardBundle": "/logos/vi/selfgo-vi.zip", "fileCount": 85}, {"id": "vi-benchgo", "name": "BenchGo · VI 资产包", "group": "产品", "svg": "/logos/vi/benchgo-vi.svg", "png": "/logos/vi/benchgo-vi.png", "preview": "/logos/vi/benchgo-vi-preview.jpg", "pdf": "/logos/vi/benchgo-vi.pdf", "bundle": "/logos/vi/benchgo-vi-assets.zip", "guide": "/logos/vi/benchgo-vi-guidelines.pdf", "boardBundle": "/logos/vi/benchgo-vi.zip", "fileCount": 85}, {"id": "reply-desk-icon", "name": "Reply Desk · 应用图标", "group": "产品", "svg": "/vi/reply-desk/reply-desk.png", "preview": "/vi/reply-desk/icon-512.png", "bundle": "/vi/reply-desk/reply-desk-icons.zip"}, {"id": "0", "name": "标准基板", "group": "基准", "svg": "/assets/originals/00-基板/小角-标准基板.svg", "png": null}, {"id": "1", "name": "主标识-单色白", "group": "基准", "svg": "/assets/originals/01-主标识/SVG/小角-主标识-单色白.svg", "png": null}, {"id": "2", "name": "主标识-单色黑", "group": "基准", "svg": "/assets/originals/01-主标识/SVG/小角-主标识-单色黑.svg", "png": null}, {"id": "3", "name": "主标识-深色底", "group": "基准", "svg": "/assets/originals/01-主标识/SVG/小角-主标识-深色底.svg", "png": null}, {"id": "4", "name": "主标识-灰底", "group": "基准", "svg": "/assets/originals/01-主标识/SVG/小角-主标识-灰底.svg", "png": null}, {"id": "5", "name": "主标识-白底", "group": "基准", "svg": "/assets/originals/01-主标识/SVG/小角-主标识-白底.svg", "png": null}, {"id": "6", "name": "主标识-辅助米底", "group": "基准", "svg": "/assets/originals/01-主标识/SVG/小角-主标识-辅助米底.svg", "png": null}, {"id": "7", "name": "主标识", "group": "基准", "svg": "/assets/originals/01-主标识/SVG/小角-主标识.svg", "png": null}, {"id": "8", "name": "APP图标", "group": "基准", "svg": "/assets/originals/02-应用图标/SVG/小角-APP图标.svg", "png": null}, {"id": "9", "name": "社交头像-圆形", "group": "基准", "svg": "/assets/originals/03-社交头像/SVG/小角-社交头像-圆形.svg", "png": null}, {"id": "10", "name": "社交头像", "group": "基准", "svg": "/assets/originals/03-社交头像/SVG/小角-社交头像.svg", "png": null}, {"id": "11", "name": "favicon", "group": "基准", "svg": "/assets/originals/06-网站favicon/SVG/小角-favicon.svg", "png": null}, {"id": "12", "name": "标准", "group": "表情", "svg": "/assets/expr-01-standard.svg", "png": "/assets/expr-01-standard.png"}, {"id": "13", "name": "开心", "group": "表情", "svg": "/assets/expr-02-happy.svg", "png": "/assets/expr-02-happy.png"}, {"id": "14", "name": "眨眼", "group": "表情", "svg": "/assets/expr-03-wink.svg", "png": "/assets/expr-03-wink.png"}, {"id": "15", "name": "大笑", "group": "表情", "svg": "/assets/expr-04-laugh.svg", "png": "/assets/expr-04-laugh.png"}, {"id": "16", "name": "哭", "group": "表情", "svg": "/assets/expr-05-cry.svg", "png": "/assets/expr-05-cry.png"}, {"id": "17", "name": "生气", "group": "表情", "svg": "/assets/expr-06-angry.svg", "png": "/assets/expr-06-angry.png"}, {"id": "18", "name": "惊讶", "group": "表情", "svg": "/assets/expr-07-wow.svg", "png": "/assets/expr-07-wow.png"}, {"id": "19", "name": "爱心眼", "group": "表情", "svg": "/assets/expr-08-love.svg", "png": "/assets/expr-08-love.png"}, {"id": "20", "name": "困", "group": "表情", "svg": "/assets/expr-09-sleepy.svg", "png": "/assets/expr-09-sleepy.png"}, {"id": "21", "name": "酷", "group": "表情", "svg": "/assets/expr-10-cool.svg", "png": "/assets/expr-10-cool.png"}, {"id": "22", "name": "晕", "group": "表情", "svg": "/assets/expr-11-dizzy.svg", "png": "/assets/expr-11-dizzy.png"}, {"id": "23", "name": "欢呼", "group": "表情", "svg": "/assets/expr-12-cheer.svg", "png": "/assets/expr-12-cheer.png"}, {"id": "24", "name": "闪闪", "group": "表情", "svg": "/assets/expr-13-star.svg", "png": "/assets/expr-13-star.png"}, {"id": "25", "name": "斜眼", "group": "表情", "svg": "/assets/expr-14-sideeye.svg", "png": "/assets/expr-14-sideeye.png"}, {"id": "26", "name": "无语", "group": "表情", "svg": "/assets/expr-15-flat.svg", "png": "/assets/expr-15-flat.png"}, {"id": "27", "name": "害羞", "group": "表情", "svg": "/assets/expr-16-shy.svg", "png": "/assets/expr-16-shy.png"}, {"id": "28", "name": "惊恐", "group": "表情", "svg": "/assets/expr-18-scare.svg", "png": "/assets/expr-18-scare.png"}, {"id": "29", "name": "可怜", "group": "表情", "svg": "/assets/expr-19-pitiful.svg", "png": "/assets/expr-19-pitiful.png"}, {"id": "30", "name": "盯", "group": "表情", "svg": "/assets/expr-20-stare.svg", "png": "/assets/expr-20-stare.png"}, {"id": "31", "name": "思考", "group": "表情", "svg": "/assets/expr-21-think.svg", "png": "/assets/expr-21-think.png"}, {"id": "32", "name": "窃喜", "group": "表情", "svg": "/assets/expr-22-glee.svg", "png": "/assets/expr-22-glee.png"}, {"id": "33", "name": "毛线帽", "group": "装饰", "svg": "/assets/deco-hat-beanie.svg", "png": "/assets/deco-hat-beanie.png"}, {"id": "34", "name": "棒球帽", "group": "装饰", "svg": "/assets/deco-hat-cap.svg", "png": "/assets/deco-hat-cap.png"}, {"id": "35", "name": "贝雷帽", "group": "装饰", "svg": "/assets/deco-hat-beret.svg", "png": "/assets/deco-hat-beret.png"}, {"id": "36", "name": "蝴蝶结", "group": "装饰", "svg": "/assets/deco-bow.svg", "png": "/assets/deco-bow.png"}, {"id": "37", "name": "发夹", "group": "装饰", "svg": "/assets/deco-hairpin.svg", "png": "/assets/deco-hairpin.png"}, {"id": "38", "name": "圣诞帽", "group": "装饰", "svg": "/assets/deco-hat-santa.svg", "png": "/assets/deco-hat-santa.png"}, {"id": "39", "name": "圆框眼镜", "group": "装饰", "svg": "/assets/deco-glasses-round.svg", "png": "/assets/deco-glasses-round.png"}, {"id": "40", "name": "墨镜", "group": "装饰", "svg": "/assets/deco-glasses-sunglasses.svg", "png": "/assets/deco-glasses-sunglasses.png"}, {"id": "41", "name": "围巾", "group": "装饰", "svg": "/assets/deco-scarf.svg", "png": "/assets/deco-scarf.png"}, {"id": "42", "name": "爱心", "group": "装饰", "svg": "/assets/deco-love.svg", "png": "/assets/deco-love.png"}, {"id": "43", "name": "睡眠 ZZZ", "group": "装饰", "svg": "/assets/deco-zzz.svg", "png": "/assets/deco-zzz.png"}, {"id": "44", "name": "看书", "group": "装饰", "svg": "/assets/scene-book.svg", "png": "/assets/scene-book.png"}, {"id": "45", "name": "账本", "group": "装饰", "svg": "/assets/scene-wallet.svg", "png": "/assets/scene-wallet.png"}, {"id": "46", "name": "完成", "group": "装饰", "svg": "/assets/scene-check.svg", "png": "/assets/scene-check.png"}, {"id": "47", "name": "查找", "group": "装饰", "svg": "/assets/scene-search.svg", "png": "/assets/scene-search.png"}, {"id": "48", "name": "提醒", "group": "装饰", "svg": "/assets/scene-bell.svg", "png": "/assets/scene-bell.png"}, {"id": "49", "name": "进度", "group": "装饰", "svg": "/assets/scene-chart.svg", "png": "/assets/scene-chart.png"}, {"id": "50", "name": "燕麦松绿", "group": "配色", "svg": "/assets/palette-original.svg", "png": "/assets/palette-original.png"}, {"id": "51", "name": "深松", "group": "配色", "svg": "/assets/palette-inkjade.svg", "png": "/assets/palette-inkjade.png"}, {"id": "52", "name": "杏仁可可", "group": "配色", "svg": "/assets/palette-peach.svg", "png": "/assets/palette-peach.png"}, {"id": "53", "name": "鼠尾草", "group": "配色", "svg": "/assets/palette-matcha.svg", "png": "/assets/palette-matcha.png"}, {"id": "54", "name": "雾蓝", "group": "配色", "svg": "/assets/palette-seasalt.svg", "png": "/assets/palette-seasalt.png"}, {"id": "55", "name": "淡粉可可", "group": "配色", "svg": "/assets/palette-sakura.svg", "png": "/assets/palette-sakura.png"}, {"id": "56", "name": "麦芽", "group": "配色", "svg": "/assets/palette-sunset.svg", "png": "/assets/palette-sunset.png"}, {"id": "57", "name": "深海", "group": "配色", "svg": "/assets/palette-nightline.svg", "png": "/assets/palette-nightline.png"}, {"id": "58", "name": "赤陶原点", "group": "配色", "svg": "/logos/terracotta-mark.svg", "png": "/logos/terracotta-mark.png"}, {"id": "59", "name": "薄荷信笺", "group": "配色", "svg": "/logos/mint-mark.svg", "png": "/logos/mint-mark.png"}, {"id": "60", "name": "午夜极光", "group": "配色", "svg": "/logos/aurora-mark.svg", "png": "/logos/aurora-mark.png"}, {"id": "61", "name": "日光俱乐部", "group": "配色", "svg": "/logos/sunny-mark.svg", "png": "/logos/sunny-mark.png"}, {"id": "62", "name": "莓果电台", "group": "配色", "svg": "/logos/berry-mark.svg", "png": "/logos/berry-mark.png"}, {"id": "63", "name": "墨白之间", "group": "配色", "svg": "/logos/mono-mark.svg", "png": "/logos/mono-mark.png"}, {"id": "64", "name": "BenchGo · 小角原配色", "group": "产品", "svg": "/logos/go/v2/benchgo-original-mark.svg", "png": "/logos/go/v2/benchgo-original-mark.png"}, {"id": "65", "name": "BenchGo · 深海蓝", "group": "产品", "svg": "/logos/go/v2/benchgo-ice-mark.svg", "png": "/logos/go/v2/benchgo-ice-mark.png"}, {"id": "66", "name": "BenchGo · 牛仔蓝", "group": "产品", "svg": "/logos/go/v2/benchgo-denim-mark.svg", "png": "/logos/go/v2/benchgo-denim-mark.png"}, {"id": "67", "name": "BenchGo · 钴蓝", "group": "产品", "svg": "/logos/go/v2/benchgo-cobalt-mark.svg", "png": "/logos/go/v2/benchgo-cobalt-mark.png"}, {"id": "68", "name": "BenchGo · 鸢尾蓝", "group": "产品", "svg": "/logos/go/v2/benchgo-iris-mark.svg", "png": "/logos/go/v2/benchgo-iris-mark.png"}, {"id": "69", "name": "BenchGo · 孔雀青", "group": "产品", "svg": "/logos/go/v2/benchgo-teal-mark.svg", "png": "/logos/go/v2/benchgo-teal-mark.png"}, {"id": "70", "name": "BenchGo · 松石绿", "group": "产品", "svg": "/logos/go/v2/benchgo-jade-mark.svg", "png": "/logos/go/v2/benchgo-jade-mark.png"}, {"id": "71", "name": "BenchGo · 橄榄绿", "group": "产品", "svg": "/logos/go/v2/benchgo-olive-mark.svg", "png": "/logos/go/v2/benchgo-olive-mark.png"}, {"id": "72", "name": "BenchGo · 石墨黑", "group": "产品", "svg": "/logos/go/v2/benchgo-mint-mark.svg", "png": "/logos/go/v2/benchgo-mint-mark.png"}, {"id": "73", "name": "BenchGo · 陶土橙", "group": "产品", "svg": "/logos/go/v2/benchgo-terracotta-mark.svg", "png": "/logos/go/v2/benchgo-terracotta-mark.png"}, {"id": "74", "name": "BenchGo · 莓果紫", "group": "产品", "svg": "/logos/go/v2/benchgo-berry-mark.svg", "png": "/logos/go/v2/benchgo-berry-mark.png"}, {"id": "75", "name": "BenchGo · 奶油杏", "group": "产品", "svg": "/logos/go/v2/benchgo-apricot-mark.svg", "png": "/logos/go/v2/benchgo-apricot-mark.png"}, {"id": "76", "name": "BenchGo · 柔雾紫", "group": "产品", "svg": "/logos/go/v2/benchgo-lilac-mark.svg", "png": "/logos/go/v2/benchgo-lilac-mark.png"}, {"id": "77", "name": "BenchGo · 晴空蓝", "group": "产品", "svg": "/logos/go/v2/benchgo-sky-mark.svg", "png": "/logos/go/v2/benchgo-sky-mark.png"}, {"id": "78", "name": "BenchGo · 鼠尾草绿", "group": "产品", "svg": "/logos/go/v2/benchgo-sage-mark.svg", "png": "/logos/go/v2/benchgo-sage-mark.png"}, {"id": "79", "name": "BenchGo · 雾蓝灰", "group": "产品", "svg": "/logos/go/v2/benchgo-mist-mark.svg", "png": "/logos/go/v2/benchgo-mist-mark.png"}, {"id": "80", "name": "BenchGo · 暖砂白", "group": "产品", "svg": "/logos/go/v2/benchgo-sand-mark.svg", "png": "/logos/go/v2/benchgo-sand-mark.png"}, {"id": "81", "name": "draftgo · 初版", "group": "产品", "svg": "/logos/go/draftgo-mark.svg", "png": "/logos/go/draftgo-mark.png"}, {"id": "82", "name": "routergo · 初版", "group": "产品", "svg": "/logos/go/routergo-mark.svg", "png": "/logos/go/routergo-mark.png"}, {"id": "83", "name": "selfgo · 初版", "group": "产品", "svg": "/logos/go/selfgo-mark.svg", "png": "/logos/go/selfgo-mark.png"}, {"id": "84", "name": "folio · 形态实验", "group": "历史", "svg": "/logos/lab/folio.svg", "png": "/logos/lab/folio.png"}, {"id": "85", "name": "orbit · 形态实验", "group": "历史", "svg": "/logos/lab/orbit.svg", "png": "/logos/lab/orbit.png"}, {"id": "86", "name": "portal · 形态实验", "group": "历史", "svg": "/logos/lab/portal.svg", "png": "/logos/lab/portal.png"}, {"id": "87", "name": "pulse · 形态实验", "group": "历史", "svg": "/logos/lab/pulse.svg", "png": "/logos/lab/pulse.png"}, {"id": "88", "name": "ribbon · 形态实验", "group": "历史", "svg": "/logos/lab/ribbon.svg", "png": "/logos/lab/ribbon.png"}, {"id": "89", "name": "stride · 形态实验", "group": "历史", "svg": "/logos/lab/stride.svg", "png": "/logos/lab/stride.png"}, {"id": "90", "name": "01-基础规范-4K", "group": "展板", "svg": "/assets/originals/05-VI展板/01-基础规范-4K.svg", "png": null}, {"id": "91", "name": "02-表情体系-4K", "group": "展板", "svg": "/assets/originals/05-VI展板/02-表情体系-4K.svg", "png": null}, {"id": "92", "name": "03-应用体系-4K", "group": "展板", "svg": "/assets/originals/05-VI展板/03-应用体系-4K.svg", "png": null}, {"id": "93", "name": "小角-VI完整展板", "group": "展板", "svg": "/assets/originals/05-VI展板/小角-VI完整展板.svg", "png": null}, {"id": "95", "name": "形态案例", "group": "展板", "svg": "/logos/studies/form-studies-board.png", "png": null}, {"id": "96", "name": "BenchGo 配色", "group": "产品", "svg": "/logos/go/v2/benchgo-palette-board.png", "png": null}, {"id": "97", "name": "BenchGo 形态对比", "group": "产品", "svg": "/logos/go/v2/benchgo-comparison.png", "png": null}, {"id": "skin-watermelon", "name": "西瓜纹", "group": "变体", "svg": "/assets/skin-watermelon.svg", "png": "/assets/skin-watermelon.png", "skin": "watermelon", "description": "深绿瓜纹沿身体两侧起伏，眼区保留一整片浅绿。"}, {"id": "skin-dragon-fruit", "name": "火龙果籽", "group": "变体", "svg": "/assets/skin-dragon-fruit.svg", "png": "/assets/skin-dragon-fruit.png", "skin": "dragon-fruit", "description": "玫红果皮从左下围住一块奶白果肉，疏疏散落着黑籽。"}, {"id": "skin-citrus", "name": "柑橘瓣", "group": "变体", "svg": "/assets/skin-citrus.svg", "png": "/assets/skin-citrus.png", "skin": "citrus", "description": "一枚柑橘切片从左下展开，明亮的橘瓣被细白膜隔开。"}, {"id": "skin-blueberry", "name": "蓝莓霜", "group": "变体", "svg": "/assets/skin-blueberry.svg", "png": "/assets/skin-blueberry.png", "skin": "blueberry", "description": "一层雾蓝果霜压在蓝紫色表皮上，右上留一枚深蓝花萼印。"}]
+[
+  {
+    "id": "94",
+    "name": "产品家族",
+    "group": "产品",
+    "svg": "/logos/go/v2/go-family-board.png",
+    "png": null,
+    "bundle": "/logos/vi/go-family-vi-assets.zip",
+    "description": "产品家族总览、完整 VI 资产与应用图标包。",
+    "pdf": "/logos/vi/go-family-vi.pdf",
+    "boardBundle": "/logos/vi/go-family-vi.zip"
+  },
+  {
+    "id": "family-icons",
+    "name": "产品家族 · 图标包",
+    "group": "产品",
+    "svg": "/logos/go/v2/go-family-board.png",
+    "bundle": "/logos/go/v2/go-family-v2.zip",
+    "description": "DraftGo、RouterGo、SelfGo、BenchGo 的产品图标合集。"
+  },
+  {
+    "id": "vi-draftgo",
+    "name": "DraftGo · VI 展板",
+    "group": "产品",
+    "svg": "/logos/vi/draftgo-vi.svg",
+    "png": "/logos/vi/draftgo-vi.png",
+    "preview": "/logos/vi/draftgo-vi-preview.jpg",
+    "pdf": "/logos/vi/draftgo-vi.pdf",
+    "bundle": "/logos/vi/draftgo-vi-assets.zip",
+    "guide": "/logos/vi/draftgo-vi-guidelines.pdf",
+    "boardBundle": "/logos/vi/draftgo-vi.zip",
+    "fileCount": 85,
+    "product": "draftgo",
+    "description": "DraftGo 的完整 VI 展板，含高清 PNG、PDF、规范手册及可编辑资产包。"
+  },
+  {
+    "id": "product-draftgo-mark",
+    "name": "DraftGo · 品牌标志",
+    "group": "产品",
+    "product": "draftgo",
+    "svg": "/logos/go/v2/draftgo-mark.svg",
+    "png": "/logos/go/v2/draftgo-mark.png"
+  },
+  {
+    "id": "product-draftgo-app",
+    "name": "DraftGo · 应用图标",
+    "group": "产品",
+    "product": "draftgo",
+    "svg": "/logos/go/v2/draftgo-app.svg",
+    "png": "/logos/go/v2/draftgo-app.png"
+  },
+  {
+    "id": "product-draftgo-mono",
+    "name": "DraftGo · 单色图标",
+    "group": "产品",
+    "product": "draftgo",
+    "svg": "/logos/go/v2/draftgo-mono.svg",
+    "png": "/logos/go/v2/draftgo-mono.png"
+  },
+  {
+    "id": "vi-routergo",
+    "name": "RouterGo · VI 展板",
+    "group": "产品",
+    "svg": "/logos/vi/routergo-vi.svg",
+    "png": "/logos/vi/routergo-vi.png",
+    "preview": "/logos/vi/routergo-vi-preview.jpg",
+    "pdf": "/logos/vi/routergo-vi.pdf",
+    "bundle": "/logos/vi/routergo-vi-assets.zip",
+    "guide": "/logos/vi/routergo-vi-guidelines.pdf",
+    "boardBundle": "/logos/vi/routergo-vi.zip",
+    "fileCount": 85,
+    "product": "routergo",
+    "description": "RouterGo 的完整 VI 展板，含高清 PNG、PDF、规范手册及可编辑资产包。"
+  },
+  {
+    "id": "product-routergo-mark",
+    "name": "RouterGo · 品牌标志",
+    "group": "产品",
+    "product": "routergo",
+    "svg": "/logos/go/v2/routergo-mark.svg",
+    "png": "/logos/go/v2/routergo-mark.png"
+  },
+  {
+    "id": "product-routergo-app",
+    "name": "RouterGo · 应用图标",
+    "group": "产品",
+    "product": "routergo",
+    "svg": "/logos/go/v2/routergo-app.svg",
+    "png": "/logos/go/v2/routergo-app.png"
+  },
+  {
+    "id": "product-routergo-mono",
+    "name": "RouterGo · 单色图标",
+    "group": "产品",
+    "product": "routergo",
+    "svg": "/logos/go/v2/routergo-mono.svg",
+    "png": "/logos/go/v2/routergo-mono.png"
+  },
+  {
+    "id": "product-routergo-reverse",
+    "name": "RouterGo · 反白图标",
+    "group": "产品",
+    "product": "routergo",
+    "svg": "/logos/go/v2/routergo-reverse.svg",
+    "png": "/logos/go/v2/routergo-reverse.png"
+  },
+  {
+    "id": "vi-selfgo",
+    "name": "SelfGo · VI 展板",
+    "group": "产品",
+    "svg": "/logos/vi/selfgo-vi.svg",
+    "png": "/logos/vi/selfgo-vi.png",
+    "preview": "/logos/vi/selfgo-vi-preview.jpg",
+    "pdf": "/logos/vi/selfgo-vi.pdf",
+    "bundle": "/logos/vi/selfgo-vi-assets.zip",
+    "guide": "/logos/vi/selfgo-vi-guidelines.pdf",
+    "boardBundle": "/logos/vi/selfgo-vi.zip",
+    "fileCount": 85,
+    "product": "selfgo",
+    "description": "SelfGo 的完整 VI 展板，含高清 PNG、PDF、规范手册及可编辑资产包。"
+  },
+  {
+    "id": "product-selfgo-mark",
+    "name": "SelfGo · 品牌标志",
+    "group": "产品",
+    "product": "selfgo",
+    "svg": "/logos/go/v2/selfgo-mark.svg",
+    "png": "/logos/go/v2/selfgo-mark.png"
+  },
+  {
+    "id": "product-selfgo-app",
+    "name": "SelfGo · 应用图标",
+    "group": "产品",
+    "product": "selfgo",
+    "svg": "/logos/go/v2/selfgo-app.svg",
+    "png": "/logos/go/v2/selfgo-app.png"
+  },
+  {
+    "id": "product-selfgo-mono",
+    "name": "SelfGo · 单色图标",
+    "group": "产品",
+    "product": "selfgo",
+    "svg": "/logos/go/v2/selfgo-mono.svg",
+    "png": "/logos/go/v2/selfgo-mono.png"
+  },
+  {
+    "id": "product-selfgo-reverse",
+    "name": "SelfGo · 反白图标",
+    "group": "产品",
+    "product": "selfgo",
+    "svg": "/logos/go/v2/selfgo-reverse.svg",
+    "png": "/logos/go/v2/selfgo-reverse.png"
+  },
+  {
+    "id": "vi-benchgo",
+    "name": "BenchGo · VI 展板",
+    "group": "产品",
+    "svg": "/logos/vi/benchgo-vi.svg",
+    "png": "/logos/vi/benchgo-vi.png",
+    "preview": "/logos/vi/benchgo-vi-preview.jpg",
+    "pdf": "/logos/vi/benchgo-vi.pdf",
+    "bundle": "/logos/vi/benchgo-vi-assets.zip",
+    "guide": "/logos/vi/benchgo-vi-guidelines.pdf",
+    "boardBundle": "/logos/vi/benchgo-vi.zip",
+    "fileCount": 85,
+    "product": "benchgo",
+    "description": "BenchGo 的完整 VI 展板，含高清 PNG、PDF、规范手册及可编辑资产包。"
+  },
+  {
+    "id": "64",
+    "name": "BenchGo · 品牌标志",
+    "group": "产品",
+    "svg": "/logos/go/v2/benchgo-original-mark.svg",
+    "png": "/logos/go/v2/benchgo-original-mark.png",
+    "product": "benchgo"
+  },
+  {
+    "id": "product-benchgo-app",
+    "name": "BenchGo · 应用图标",
+    "group": "产品",
+    "product": "benchgo",
+    "svg": "/logos/go/v2/benchgo-original-app.svg",
+    "png": "/logos/go/v2/benchgo-original-app.png"
+  },
+  {
+    "id": "product-benchgo-mono",
+    "name": "BenchGo · 单色图标",
+    "group": "产品",
+    "product": "benchgo",
+    "svg": "/logos/go/v2/benchgo-mono.svg",
+    "png": "/logos/go/v2/benchgo-mono.png"
+  },
+  {
+    "id": "product-benchgo-reverse",
+    "name": "BenchGo · 反白图标",
+    "group": "产品",
+    "product": "benchgo",
+    "svg": "/logos/go/v2/benchgo-reverse.svg",
+    "png": "/logos/go/v2/benchgo-reverse.png"
+  },
+  {
+    "id": "reply-desk-icon",
+    "name": "Reply Desk · 应用图标",
+    "group": "产品",
+    "svg": "/vi/reply-desk/reply-desk.png",
+    "preview": "/vi/reply-desk/icon-512.png",
+    "bundle": "/vi/reply-desk/reply-desk-icons.zip",
+    "product": "reply-desk",
+    "description": "透明底 PNG、Windows ICO 和 macOS ICNS。"
+  },
+  {
+    "id": "65",
+    "name": "BenchGo · 深海蓝",
+    "group": "产品",
+    "svg": "/logos/go/v2/benchgo-ice-mark.svg",
+    "png": "/logos/go/v2/benchgo-ice-mark.png",
+    "product": "benchgo"
+  },
+  {
+    "id": "66",
+    "name": "BenchGo · 牛仔蓝",
+    "group": "产品",
+    "svg": "/logos/go/v2/benchgo-denim-mark.svg",
+    "png": "/logos/go/v2/benchgo-denim-mark.png",
+    "product": "benchgo"
+  },
+  {
+    "id": "67",
+    "name": "BenchGo · 钴蓝",
+    "group": "产品",
+    "svg": "/logos/go/v2/benchgo-cobalt-mark.svg",
+    "png": "/logos/go/v2/benchgo-cobalt-mark.png",
+    "product": "benchgo"
+  },
+  {
+    "id": "68",
+    "name": "BenchGo · 鸢尾蓝",
+    "group": "产品",
+    "svg": "/logos/go/v2/benchgo-iris-mark.svg",
+    "png": "/logos/go/v2/benchgo-iris-mark.png",
+    "product": "benchgo"
+  },
+  {
+    "id": "69",
+    "name": "BenchGo · 孔雀青",
+    "group": "产品",
+    "svg": "/logos/go/v2/benchgo-teal-mark.svg",
+    "png": "/logos/go/v2/benchgo-teal-mark.png",
+    "product": "benchgo"
+  },
+  {
+    "id": "70",
+    "name": "BenchGo · 松石绿",
+    "group": "产品",
+    "svg": "/logos/go/v2/benchgo-jade-mark.svg",
+    "png": "/logos/go/v2/benchgo-jade-mark.png",
+    "product": "benchgo"
+  },
+  {
+    "id": "71",
+    "name": "BenchGo · 橄榄绿",
+    "group": "产品",
+    "svg": "/logos/go/v2/benchgo-olive-mark.svg",
+    "png": "/logos/go/v2/benchgo-olive-mark.png",
+    "product": "benchgo"
+  },
+  {
+    "id": "72",
+    "name": "BenchGo · 石墨黑",
+    "group": "产品",
+    "svg": "/logos/go/v2/benchgo-mint-mark.svg",
+    "png": "/logos/go/v2/benchgo-mint-mark.png",
+    "product": "benchgo"
+  },
+  {
+    "id": "73",
+    "name": "BenchGo · 陶土橙",
+    "group": "产品",
+    "svg": "/logos/go/v2/benchgo-terracotta-mark.svg",
+    "png": "/logos/go/v2/benchgo-terracotta-mark.png",
+    "product": "benchgo"
+  },
+  {
+    "id": "74",
+    "name": "BenchGo · 莓果紫",
+    "group": "产品",
+    "svg": "/logos/go/v2/benchgo-berry-mark.svg",
+    "png": "/logos/go/v2/benchgo-berry-mark.png",
+    "product": "benchgo"
+  },
+  {
+    "id": "75",
+    "name": "BenchGo · 奶油杏",
+    "group": "产品",
+    "svg": "/logos/go/v2/benchgo-apricot-mark.svg",
+    "png": "/logos/go/v2/benchgo-apricot-mark.png",
+    "product": "benchgo"
+  },
+  {
+    "id": "76",
+    "name": "BenchGo · 柔雾紫",
+    "group": "产品",
+    "svg": "/logos/go/v2/benchgo-lilac-mark.svg",
+    "png": "/logos/go/v2/benchgo-lilac-mark.png",
+    "product": "benchgo"
+  },
+  {
+    "id": "77",
+    "name": "BenchGo · 晴空蓝",
+    "group": "产品",
+    "svg": "/logos/go/v2/benchgo-sky-mark.svg",
+    "png": "/logos/go/v2/benchgo-sky-mark.png",
+    "product": "benchgo"
+  },
+  {
+    "id": "78",
+    "name": "BenchGo · 鼠尾草绿",
+    "group": "产品",
+    "svg": "/logos/go/v2/benchgo-sage-mark.svg",
+    "png": "/logos/go/v2/benchgo-sage-mark.png",
+    "product": "benchgo"
+  },
+  {
+    "id": "79",
+    "name": "BenchGo · 雾蓝灰",
+    "group": "产品",
+    "svg": "/logos/go/v2/benchgo-mist-mark.svg",
+    "png": "/logos/go/v2/benchgo-mist-mark.png",
+    "product": "benchgo"
+  },
+  {
+    "id": "80",
+    "name": "BenchGo · 暖砂白",
+    "group": "产品",
+    "svg": "/logos/go/v2/benchgo-sand-mark.svg",
+    "png": "/logos/go/v2/benchgo-sand-mark.png",
+    "product": "benchgo"
+  },
+  {
+    "id": "81",
+    "name": "draftgo · 初版",
+    "group": "产品",
+    "svg": "/logos/go/draftgo-mark.svg",
+    "png": "/logos/go/draftgo-mark.png",
+    "product": "draftgo"
+  },
+  {
+    "id": "82",
+    "name": "routergo · 初版",
+    "group": "产品",
+    "svg": "/logos/go/routergo-mark.svg",
+    "png": "/logos/go/routergo-mark.png",
+    "product": "routergo"
+  },
+  {
+    "id": "83",
+    "name": "selfgo · 初版",
+    "group": "产品",
+    "svg": "/logos/go/selfgo-mark.svg",
+    "png": "/logos/go/selfgo-mark.png",
+    "product": "selfgo"
+  },
+  {
+    "id": "96",
+    "name": "BenchGo 配色",
+    "group": "产品",
+    "svg": "/logos/go/v2/benchgo-palette-board.png",
+    "png": null,
+    "product": "benchgo"
+  },
+  {
+    "id": "97",
+    "name": "BenchGo 形态对比",
+    "group": "产品",
+    "svg": "/logos/go/v2/benchgo-comparison.png",
+    "png": null,
+    "product": "benchgo"
+  },
+  {
+    "id": "0",
+    "name": "标准基板",
+    "group": "基准",
+    "svg": "/assets/originals/00-基板/小角-标准基板.svg",
+    "png": null
+  },
+  {
+    "id": "1",
+    "name": "主标识-单色白",
+    "group": "基准",
+    "svg": "/assets/originals/01-主标识/SVG/小角-主标识-单色白.svg",
+    "png": null
+  },
+  {
+    "id": "2",
+    "name": "主标识-单色黑",
+    "group": "基准",
+    "svg": "/assets/originals/01-主标识/SVG/小角-主标识-单色黑.svg",
+    "png": null
+  },
+  {
+    "id": "3",
+    "name": "主标识-深色底",
+    "group": "基准",
+    "svg": "/assets/originals/01-主标识/SVG/小角-主标识-深色底.svg",
+    "png": null
+  },
+  {
+    "id": "4",
+    "name": "主标识-灰底",
+    "group": "基准",
+    "svg": "/assets/originals/01-主标识/SVG/小角-主标识-灰底.svg",
+    "png": null
+  },
+  {
+    "id": "5",
+    "name": "主标识-白底",
+    "group": "基准",
+    "svg": "/assets/originals/01-主标识/SVG/小角-主标识-白底.svg",
+    "png": null
+  },
+  {
+    "id": "6",
+    "name": "主标识-辅助米底",
+    "group": "基准",
+    "svg": "/assets/originals/01-主标识/SVG/小角-主标识-辅助米底.svg",
+    "png": null
+  },
+  {
+    "id": "7",
+    "name": "主标识",
+    "group": "基准",
+    "svg": "/assets/originals/01-主标识/SVG/小角-主标识.svg",
+    "png": null
+  },
+  {
+    "id": "8",
+    "name": "APP图标",
+    "group": "基准",
+    "svg": "/assets/originals/02-应用图标/SVG/小角-APP图标.svg",
+    "png": null
+  },
+  {
+    "id": "9",
+    "name": "社交头像-圆形",
+    "group": "基准",
+    "svg": "/assets/originals/03-社交头像/SVG/小角-社交头像-圆形.svg",
+    "png": null
+  },
+  {
+    "id": "10",
+    "name": "社交头像",
+    "group": "基准",
+    "svg": "/assets/originals/03-社交头像/SVG/小角-社交头像.svg",
+    "png": null
+  },
+  {
+    "id": "11",
+    "name": "favicon",
+    "group": "基准",
+    "svg": "/assets/originals/06-网站favicon/SVG/小角-favicon.svg",
+    "png": null
+  },
+  {
+    "id": "12",
+    "name": "标准",
+    "group": "表情",
+    "svg": "/assets/expr-01-standard.svg",
+    "png": "/assets/expr-01-standard.png"
+  },
+  {
+    "id": "13",
+    "name": "开心",
+    "group": "表情",
+    "svg": "/assets/expr-02-happy.svg",
+    "png": "/assets/expr-02-happy.png"
+  },
+  {
+    "id": "14",
+    "name": "眨眼",
+    "group": "表情",
+    "svg": "/assets/expr-03-wink.svg",
+    "png": "/assets/expr-03-wink.png"
+  },
+  {
+    "id": "15",
+    "name": "大笑",
+    "group": "表情",
+    "svg": "/assets/expr-04-laugh.svg",
+    "png": "/assets/expr-04-laugh.png"
+  },
+  {
+    "id": "16",
+    "name": "哭",
+    "group": "表情",
+    "svg": "/assets/expr-05-cry.svg",
+    "png": "/assets/expr-05-cry.png"
+  },
+  {
+    "id": "17",
+    "name": "生气",
+    "group": "表情",
+    "svg": "/assets/expr-06-angry.svg",
+    "png": "/assets/expr-06-angry.png"
+  },
+  {
+    "id": "18",
+    "name": "惊讶",
+    "group": "表情",
+    "svg": "/assets/expr-07-wow.svg",
+    "png": "/assets/expr-07-wow.png"
+  },
+  {
+    "id": "19",
+    "name": "爱心眼",
+    "group": "表情",
+    "svg": "/assets/expr-08-love.svg",
+    "png": "/assets/expr-08-love.png"
+  },
+  {
+    "id": "20",
+    "name": "困",
+    "group": "表情",
+    "svg": "/assets/expr-09-sleepy.svg",
+    "png": "/assets/expr-09-sleepy.png"
+  },
+  {
+    "id": "21",
+    "name": "酷",
+    "group": "表情",
+    "svg": "/assets/expr-10-cool.svg",
+    "png": "/assets/expr-10-cool.png"
+  },
+  {
+    "id": "22",
+    "name": "晕",
+    "group": "表情",
+    "svg": "/assets/expr-11-dizzy.svg",
+    "png": "/assets/expr-11-dizzy.png"
+  },
+  {
+    "id": "23",
+    "name": "欢呼",
+    "group": "表情",
+    "svg": "/assets/expr-12-cheer.svg",
+    "png": "/assets/expr-12-cheer.png"
+  },
+  {
+    "id": "24",
+    "name": "闪闪",
+    "group": "表情",
+    "svg": "/assets/expr-13-star.svg",
+    "png": "/assets/expr-13-star.png"
+  },
+  {
+    "id": "25",
+    "name": "斜眼",
+    "group": "表情",
+    "svg": "/assets/expr-14-sideeye.svg",
+    "png": "/assets/expr-14-sideeye.png"
+  },
+  {
+    "id": "26",
+    "name": "无语",
+    "group": "表情",
+    "svg": "/assets/expr-15-flat.svg",
+    "png": "/assets/expr-15-flat.png"
+  },
+  {
+    "id": "27",
+    "name": "害羞",
+    "group": "表情",
+    "svg": "/assets/expr-16-shy.svg",
+    "png": "/assets/expr-16-shy.png"
+  },
+  {
+    "id": "28",
+    "name": "惊恐",
+    "group": "表情",
+    "svg": "/assets/expr-18-scare.svg",
+    "png": "/assets/expr-18-scare.png"
+  },
+  {
+    "id": "29",
+    "name": "可怜",
+    "group": "表情",
+    "svg": "/assets/expr-19-pitiful.svg",
+    "png": "/assets/expr-19-pitiful.png"
+  },
+  {
+    "id": "30",
+    "name": "盯",
+    "group": "表情",
+    "svg": "/assets/expr-20-stare.svg",
+    "png": "/assets/expr-20-stare.png"
+  },
+  {
+    "id": "31",
+    "name": "思考",
+    "group": "表情",
+    "svg": "/assets/expr-21-think.svg",
+    "png": "/assets/expr-21-think.png"
+  },
+  {
+    "id": "32",
+    "name": "窃喜",
+    "group": "表情",
+    "svg": "/assets/expr-22-glee.svg",
+    "png": "/assets/expr-22-glee.png"
+  },
+  {
+    "id": "33",
+    "name": "毛线帽",
+    "group": "装饰",
+    "svg": "/assets/deco-hat-beanie.svg",
+    "png": "/assets/deco-hat-beanie.png"
+  },
+  {
+    "id": "34",
+    "name": "棒球帽",
+    "group": "装饰",
+    "svg": "/assets/deco-hat-cap.svg",
+    "png": "/assets/deco-hat-cap.png"
+  },
+  {
+    "id": "35",
+    "name": "贝雷帽",
+    "group": "装饰",
+    "svg": "/assets/deco-hat-beret.svg",
+    "png": "/assets/deco-hat-beret.png"
+  },
+  {
+    "id": "36",
+    "name": "蝴蝶结",
+    "group": "装饰",
+    "svg": "/assets/deco-bow.svg",
+    "png": "/assets/deco-bow.png"
+  },
+  {
+    "id": "37",
+    "name": "发夹",
+    "group": "装饰",
+    "svg": "/assets/deco-hairpin.svg",
+    "png": "/assets/deco-hairpin.png"
+  },
+  {
+    "id": "38",
+    "name": "圣诞帽",
+    "group": "装饰",
+    "svg": "/assets/deco-hat-santa.svg",
+    "png": "/assets/deco-hat-santa.png"
+  },
+  {
+    "id": "39",
+    "name": "圆框眼镜",
+    "group": "装饰",
+    "svg": "/assets/deco-glasses-round.svg",
+    "png": "/assets/deco-glasses-round.png"
+  },
+  {
+    "id": "40",
+    "name": "墨镜",
+    "group": "装饰",
+    "svg": "/assets/deco-glasses-sunglasses.svg",
+    "png": "/assets/deco-glasses-sunglasses.png"
+  },
+  {
+    "id": "41",
+    "name": "围巾",
+    "group": "装饰",
+    "svg": "/assets/deco-scarf.svg",
+    "png": "/assets/deco-scarf.png"
+  },
+  {
+    "id": "42",
+    "name": "爱心",
+    "group": "装饰",
+    "svg": "/assets/deco-love.svg",
+    "png": "/assets/deco-love.png"
+  },
+  {
+    "id": "43",
+    "name": "睡眠 ZZZ",
+    "group": "装饰",
+    "svg": "/assets/deco-zzz.svg",
+    "png": "/assets/deco-zzz.png"
+  },
+  {
+    "id": "44",
+    "name": "看书",
+    "group": "装饰",
+    "svg": "/assets/scene-book.svg",
+    "png": "/assets/scene-book.png"
+  },
+  {
+    "id": "45",
+    "name": "账本",
+    "group": "装饰",
+    "svg": "/assets/scene-wallet.svg",
+    "png": "/assets/scene-wallet.png"
+  },
+  {
+    "id": "46",
+    "name": "完成",
+    "group": "装饰",
+    "svg": "/assets/scene-check.svg",
+    "png": "/assets/scene-check.png"
+  },
+  {
+    "id": "47",
+    "name": "查找",
+    "group": "装饰",
+    "svg": "/assets/scene-search.svg",
+    "png": "/assets/scene-search.png"
+  },
+  {
+    "id": "48",
+    "name": "提醒",
+    "group": "装饰",
+    "svg": "/assets/scene-bell.svg",
+    "png": "/assets/scene-bell.png"
+  },
+  {
+    "id": "49",
+    "name": "进度",
+    "group": "装饰",
+    "svg": "/assets/scene-chart.svg",
+    "png": "/assets/scene-chart.png"
+  },
+  {
+    "id": "50",
+    "name": "燕麦松绿",
+    "group": "配色",
+    "svg": "/assets/palette-original.svg",
+    "png": "/assets/palette-original.png"
+  },
+  {
+    "id": "51",
+    "name": "深松",
+    "group": "配色",
+    "svg": "/assets/palette-inkjade.svg",
+    "png": "/assets/palette-inkjade.png"
+  },
+  {
+    "id": "52",
+    "name": "杏仁可可",
+    "group": "配色",
+    "svg": "/assets/palette-peach.svg",
+    "png": "/assets/palette-peach.png"
+  },
+  {
+    "id": "53",
+    "name": "鼠尾草",
+    "group": "配色",
+    "svg": "/assets/palette-matcha.svg",
+    "png": "/assets/palette-matcha.png"
+  },
+  {
+    "id": "54",
+    "name": "雾蓝",
+    "group": "配色",
+    "svg": "/assets/palette-seasalt.svg",
+    "png": "/assets/palette-seasalt.png"
+  },
+  {
+    "id": "55",
+    "name": "淡粉可可",
+    "group": "配色",
+    "svg": "/assets/palette-sakura.svg",
+    "png": "/assets/palette-sakura.png"
+  },
+  {
+    "id": "56",
+    "name": "麦芽",
+    "group": "配色",
+    "svg": "/assets/palette-sunset.svg",
+    "png": "/assets/palette-sunset.png"
+  },
+  {
+    "id": "57",
+    "name": "深海",
+    "group": "配色",
+    "svg": "/assets/palette-nightline.svg",
+    "png": "/assets/palette-nightline.png"
+  },
+  {
+    "id": "58",
+    "name": "赤陶原点",
+    "group": "配色",
+    "svg": "/logos/terracotta-mark.svg",
+    "png": "/logos/terracotta-mark.png"
+  },
+  {
+    "id": "59",
+    "name": "薄荷信笺",
+    "group": "配色",
+    "svg": "/logos/mint-mark.svg",
+    "png": "/logos/mint-mark.png"
+  },
+  {
+    "id": "60",
+    "name": "午夜极光",
+    "group": "配色",
+    "svg": "/logos/aurora-mark.svg",
+    "png": "/logos/aurora-mark.png"
+  },
+  {
+    "id": "61",
+    "name": "日光俱乐部",
+    "group": "配色",
+    "svg": "/logos/sunny-mark.svg",
+    "png": "/logos/sunny-mark.png"
+  },
+  {
+    "id": "62",
+    "name": "莓果电台",
+    "group": "配色",
+    "svg": "/logos/berry-mark.svg",
+    "png": "/logos/berry-mark.png"
+  },
+  {
+    "id": "63",
+    "name": "墨白之间",
+    "group": "配色",
+    "svg": "/logos/mono-mark.svg",
+    "png": "/logos/mono-mark.png"
+  },
+  {
+    "id": "84",
+    "name": "folio · 形态实验",
+    "group": "历史",
+    "svg": "/logos/lab/folio.svg",
+    "png": "/logos/lab/folio.png"
+  },
+  {
+    "id": "85",
+    "name": "orbit · 形态实验",
+    "group": "历史",
+    "svg": "/logos/lab/orbit.svg",
+    "png": "/logos/lab/orbit.png"
+  },
+  {
+    "id": "86",
+    "name": "portal · 形态实验",
+    "group": "历史",
+    "svg": "/logos/lab/portal.svg",
+    "png": "/logos/lab/portal.png"
+  },
+  {
+    "id": "87",
+    "name": "pulse · 形态实验",
+    "group": "历史",
+    "svg": "/logos/lab/pulse.svg",
+    "png": "/logos/lab/pulse.png"
+  },
+  {
+    "id": "88",
+    "name": "ribbon · 形态实验",
+    "group": "历史",
+    "svg": "/logos/lab/ribbon.svg",
+    "png": "/logos/lab/ribbon.png"
+  },
+  {
+    "id": "89",
+    "name": "stride · 形态实验",
+    "group": "历史",
+    "svg": "/logos/lab/stride.svg",
+    "png": "/logos/lab/stride.png"
+  },
+  {
+    "id": "90",
+    "name": "01-基础规范-4K",
+    "group": "展板",
+    "svg": "/assets/originals/05-VI展板/01-基础规范-4K.svg",
+    "png": null
+  },
+  {
+    "id": "91",
+    "name": "02-表情体系-4K",
+    "group": "展板",
+    "svg": "/assets/originals/05-VI展板/02-表情体系-4K.svg",
+    "png": null
+  },
+  {
+    "id": "92",
+    "name": "03-应用体系-4K",
+    "group": "展板",
+    "svg": "/assets/originals/05-VI展板/03-应用体系-4K.svg",
+    "png": null
+  },
+  {
+    "id": "93",
+    "name": "小角-VI完整展板",
+    "group": "展板",
+    "svg": "/assets/originals/05-VI展板/小角-VI完整展板.svg",
+    "png": null
+  },
+  {
+    "id": "95",
+    "name": "形态案例",
+    "group": "展板",
+    "svg": "/logos/studies/form-studies-board.png",
+    "png": null
+  },
+  {
+    "id": "skin-watermelon",
+    "name": "西瓜纹",
+    "group": "变体",
+    "svg": "/assets/skin-watermelon.svg",
+    "png": "/assets/skin-watermelon.png",
+    "skin": "watermelon",
+    "description": "深绿瓜纹沿身体两侧起伏，眼区保留一整片浅绿。"
+  },
+  {
+    "id": "skin-dragon-fruit",
+    "name": "火龙果籽",
+    "group": "变体",
+    "svg": "/assets/skin-dragon-fruit.svg",
+    "png": "/assets/skin-dragon-fruit.png",
+    "skin": "dragon-fruit",
+    "description": "玫红果皮从左下围住一块奶白果肉，疏疏散落着黑籽。"
+  },
+  {
+    "id": "skin-citrus",
+    "name": "柑橘瓣",
+    "group": "变体",
+    "svg": "/assets/skin-citrus.svg",
+    "png": "/assets/skin-citrus.png",
+    "skin": "citrus",
+    "description": "一枚柑橘切片从左下展开，明亮的橘瓣被细白膜隔开。"
+  },
+  {
+    "id": "skin-blueberry",
+    "name": "蓝莓霜",
+    "group": "变体",
+    "svg": "/assets/skin-blueberry.svg",
+    "png": "/assets/skin-blueberry.png",
+    "skin": "blueberry",
+    "description": "一层雾蓝果霜压在蓝紫色表皮上，右上留一枚深蓝花萼印。"
+  },
+  {
+    "id": "case-orbital",
+    "name": "环绕之间",
+    "group": "历史",
+    "svg": "/logos/studies/orbital-mark.svg",
+    "png": "/logos/studies/orbital-mark.png",
+    "bundle": "/logos/studies/orbital.zip",
+    "description": "一条完整的椭圆从身后绕过，外侧的暖色模块成为连接的落点。小角稳稳留在中心。"
+  },
+  {
+    "id": "case-companion",
+    "name": "双星相伴",
+    "group": "历史",
+    "svg": "/logos/studies/companion-mark.svg",
+    "png": "/logos/studies/companion-mark.png",
+    "bundle": "/logos/studies/companion.zip",
+    "description": "两个大小不同的节点沿同一条曲线相遇，表达彼此响应的伙伴关系。连接线藏在身体后方。"
+  },
+  {
+    "id": "case-bridge",
+    "name": "连接有度",
+    "group": "历史",
+    "svg": "/logos/studies/bridge-mark.svg",
+    "png": "/logos/studies/bridge-mark.png",
+    "bundle": "/logos/studies/bridge.zip",
+    "description": "两端的连接模块以折线路径接入，圆角与小角相互呼应。完整的面部留出清楚、安静的中心。"
+  },
+  {
+    "id": "case-echo",
+    "name": "听见回响",
+    "group": "历史",
+    "svg": "/logos/studies/echo-mark.svg",
+    "png": "/logos/studies/echo-mark.png",
+    "bundle": "/logos/studies/echo.zip",
+    "description": "两道舒展的声弧停在身体外侧，既有声音的节奏，也有倾听的余地。双眼保留最初的神情。"
+  },
+  {
+    "id": "case-folio",
+    "name": "思绪叠层",
+    "group": "历史",
+    "svg": "/logos/studies/folio-mark.svg",
+    "png": "/logos/studies/folio-mark.png",
+    "bundle": "/logos/studies/folio.zip",
+    "description": "向两个方向轻轻错开的画布形成层次。最前方始终是完整的小角，像把散落的思绪慢慢收好。"
+  },
+  {
+    "id": "case-bookmark",
+    "name": "留在这一页",
+    "group": "历史",
+    "svg": "/logos/studies/bookmark-mark.svg",
+    "png": "/logos/studies/bookmark-mark.png",
+    "bundle": "/logos/studies/bookmark.zip",
+    "description": "一条书签从小角身后穿过，只在上下露出。把重要的一页留住，也给简洁的轮廓添一处记忆点。"
+  },
+  {
+    "id": "case-index",
+    "name": "各有位置",
+    "group": "历史",
+    "svg": "/logos/studies/index-mark.svg",
+    "png": "/logos/studies/index-mark.png",
+    "bundle": "/logos/studies/index.zip",
+    "description": "三枚圆角索引从上缘依次露出，以深浅区分层级。整齐的节奏承接分类与整理的秩序感。"
+  },
+  {
+    "id": "case-frame",
+    "name": "留一点白",
+    "group": "历史",
+    "svg": "/logos/studies/frame-mark.svg",
+    "png": "/logos/studies/frame-mark.png",
+    "bundle": "/logos/studies/frame.zip",
+    "description": "四个取景角在身体之外留出距离，其中一角点亮。用留白提示专注，让小角成为画面里的主角。"
+  },
+  {
+    "id": "case-shelter",
+    "name": "安心所在",
+    "group": "历史",
+    "svg": "/logos/studies/shelter-mark.svg",
+    "png": "/logos/studies/shelter-mark.png",
+    "bundle": "/logos/studies/shelter.zip",
+    "description": "柔和的拱线从身后撑起一小片空间，温暖的小方块停在拱顶。亲近的保护感来自周围的留白。"
+  },
+  {
+    "id": "case-dock",
+    "name": "轻轻靠岸",
+    "group": "历史",
+    "svg": "/logos/studies/dock-mark.svg",
+    "png": "/logos/studies/dock-mark.png",
+    "bundle": "/logos/studies/dock.zip",
+    "description": "一条开放的底部曲线承接小角，外侧亮点保持清醒。它安静地在场，随时可以一起开始工作。"
+  },
+  {
+    "id": "case-horizon",
+    "name": "向着微光",
+    "group": "历史",
+    "svg": "/logos/studies/horizon-mark.svg",
+    "png": "/logos/studies/horizon-mark.png",
+    "bundle": "/logos/studies/horizon.zip",
+    "description": "一轮小小的日光从身后升起，下方的弧线向远处舒展。身体保持平正，轻快感交给周围的景象。"
+  },
+  {
+    "id": "case-ribbon",
+    "name": "值得珍藏",
+    "group": "历史",
+    "svg": "/logos/studies/ribbon-mark.svg",
+    "png": "/logos/studies/ribbon-mark.png",
+    "bundle": "/logos/studies/ribbon.zip",
+    "description": "独立的圆章与短缎带露在右侧，像一次被认真记录的小成就。奖章和切角各自完整、互不借形。"
+  }
+]
